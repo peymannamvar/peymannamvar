@@ -1,48 +1,74 @@
 # Peyman Namvar
 
-### Front-End Developer | WordPress Developer
+<h3 align="center">
+  Front-End Developer | WordPress Developer
+</h3>
 
-I'm a web developer passionate about building clean, responsive, and user-friendly websites.
+<p align="center">
+  Building clean, responsive, and user-friendly web experiences.
+</p>
 
-My main focus is front-end development, where I enjoy turning designs into functional and accessible web experiences.
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Front--End%20Development-0A84FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Currently_Learning-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-I also have experience in WordPress website development and a background in Python programming.
+---
 
-Currently, I'm focused on improving my JavaScript skills and building modern web projects.
+### About Me
+
+I'm a web developer passionate about creating modern websites and meaningful digital experiences.
+
+- Focused on **Front-End Development** and modern web interfaces.
+- Experienced in **HTML, CSS, Flexbox**, and responsive layouts.
+- Skilled in **WordPress** website design and development.
+- Currently improving my **JavaScript** skills.
+- Background in **Python** programming.
+
+I believe in learning by building and improving through practical experience.
 
 ---
 
 ### Tech Stack
 
-**Front-End**
+**Front-End Development**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
 **CMS & Website Development**
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress" />
+</p>
 
 **Other Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
 
 ---
 
-### Currently Focused On
+### Current Focus
 
-- Improving JavaScript fundamentals.
+- Strengthening JavaScript fundamentals.
 - Building responsive and modern web interfaces.
-- Writing cleaner and more maintainable code.
-- Developing practical front-end projects.
+- Improving code quality and problem-solving skills.
+- Creating practical front-end projects.
 
 ---
 
-### Connect With Me
+### GitHub Activity
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/peymannamvar)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=peymannamvar&show_icons=true&hide_border=true&theme=transparent&title_color=0A84FF&icon_color=0A84FF" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peymannamvar&layout=compact&hide_border=true&theme=transparent&title_color=0A84FF" height="160" />
+</p>
 
 ---
 
-*Learning, building, and improving every day.*
+<p align="center">
+  <i>Learning by building. Growing with every project.</i>
+</p>
