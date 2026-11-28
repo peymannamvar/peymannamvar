@@ -32,23 +32,19 @@ I believe in learning by building and improving through practical experience.
 **Front-End Development**
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
 **CMS & Website Development**
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" width="45" height="45" alt="WordPress" />
+  <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" />
 </p>
 
 **Other Programming Languages**
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=python,php&theme=dark" />
 </p>
 
 ---
