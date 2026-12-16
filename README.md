@@ -1,8 +1,8 @@
 # Peyman Namvar
 
-\<h3 align="center">Software Developer | Product Builder\</h3>
+<h3 align="center">Software Developer | Product Builder\</h3>
 
-\<p align="center">   Interested in building useful digital products and solving real-world problems through technology. \</p>
+<p align="center">   Interested in building useful digital products and solving real-world problems through technology. \</p>
 
 ---
 
@@ -22,6 +22,6 @@ Explore my repositories to see what I'm building.
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<i>Building. Learning. Improving.\</i>
-\</p>
+</p>
