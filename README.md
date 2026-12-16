@@ -1,47 +1,44 @@
 # Peyman Namvar
 
-<h3 align="center">Front-End Developer | WordPress Developer</h3>
+<h3 align="center">Software Developer | Product Builder</h3>
 
 <p align="center">
-  Building clean, responsive, and user-friendly web experiences.
+  Building web applications and digital products through code.
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Focus-Software_Development-0A84FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Currently_Learning-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Focus-Front--End_Development-0A84FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Exploring-Product_Development-8A2BE2?style=flat-square" />
 </p>
 
 ---
 
 ### About Me
 
-I'm a web developer passionate about building modern websites and creating meaningful digital experiences.
+I'm a software developer focused on building practical web experiences and digital products.
 
-- Focused on Front-End Development.
-- Experienced in HTML, CSS, Flexbox, and responsive layouts.
-- Skilled in WordPress website design and development.
-- Currently improving my JavaScript skills.
+My background includes WordPress website development and front-end technologies. I'm currently strengthening my software engineering skills and expanding my ability to build complete applications.
+
+- Building responsive websites and web interfaces.
+- Working with HTML, CSS, and WordPress.
+- Developing my JavaScript and front-end development skills.
 - Familiar with Python programming.
+- Interested in software engineering, AI-powered products, and entrepreneurship.
 
-I believe in learning by building and improving through practical experience.
+I believe in learning by building, solving real-world problems, and continuously improving through practical experience.
 
 ---
 
 ### Tech Stack
 
-**Front-End Development**
+**Web Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress&theme=dark" />
 </p>
 
-**CMS & Website Development**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=wordpress&theme=dark" />
-</p>
-
-**Other Programming Languages**
+**Programming Languages**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,php&theme=dark" />
@@ -51,10 +48,10 @@ I believe in learning by building and improving through practical experience.
 
 ### Currently Working On
 
-- Improving JavaScript fundamentals.
-- Building responsive and modern web interfaces.
-- Writing clean and maintainable code.
-- Developing practical front-end projects.
+- Strengthening JavaScript fundamentals.
+- Building modern and responsive web applications.
+- Improving software engineering practices.
+- Exploring how technology can solve real-world problems.
 
 ---
 
@@ -68,5 +65,5 @@ I believe in learning by building and improving through practical experience.
 ---
 
 <p align="center">
-  <i>Learning by building. Growing with every project.</i>
+  <i>Learning by building. Creating with purpose.</i>
 </p>
