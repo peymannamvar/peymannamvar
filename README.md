@@ -47,11 +47,6 @@ I enjoy creating web interfaces, exploring new ideas, and understanding the engi
   <img src="https://skillicons.dev/icons?i=figma,ps,git,github,vscode" />
 </p>
 
-### GitHub
-
-<div align="center">
-
-<img height="140" src="https://github-readme-stats.vercel.app/api?username=peymannamvar&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&theme=transparent&include_all_commits=true" />
 
 </div>
 
