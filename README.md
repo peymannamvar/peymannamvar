@@ -2,13 +2,21 @@
 
 # Peyman Namvar
 
-### Frontend Developer | Web Developer
+### Front-end Developer
 
-I build modern web experiences with a focus on clean interfaces, thoughtful design, and practical solutions.
+**Turning ideas into meaningful digital experiences.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peymannamvar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peyman-namvar/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/peyman.namvar/)
+<p>
+  <a href="https://github.com/peymannamvar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/peyman-namvar/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/peyman.namvar/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
@@ -16,40 +24,37 @@ I build modern web experiences with a focus on clean interfaces, thoughtful desi
 
 ## About Me
 
-I'm a Web Developer passionate about building digital products and creating intuitive user experiences.
+I'm a Front-end Developer interested in building modern, intuitive, and user-friendly web experiences.
 
-- Focused on **Frontend & Web Development**
-- Interested in **UI/UX Design** and modern web interfaces
-- Experienced with **WordPress** and website development
-- Enjoy working with programming languages and exploring how software systems work
-- Interested in building useful products and turning ideas into reality
+I enjoy combining development and design to create clean interfaces and practical digital solutions. I'm particularly interested in understanding how software works, solving problems, and turning ideas into functional products.
 
-## Tech Stack & Tools
+My interests include:
 
-**Languages & Web Technologies**
+- Front-end Development
+- UI/UX Design
+- Web Technologies
+- Software Engineering
+- Product Development
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,tailwind" />
+## Technologies & Tools
+
+**Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,wordpress" />
 </p>
 
-**Tools & Platforms**
+**Design & Tools**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,wordpress,figma,ps,vscode" />
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,git,github,vscode" />
 </p>
 
-## Featured Projects
-
-- **[PHP Blog](https://github.com/peymannamvar/php_blog)** — A functional blog with a lightweight CMS built using PHP.
-- **[Todo List](https://github.com/peymannamvar/todolist)** — A task management application built with JavaScript and Tailwind CSS.
-- **[Portfolio](https://github.com/peymannamvar/portfolio)** — My personal portfolio website.
-- **[DrCopy](https://github.com/peymannamvar/drcopy)** — A TypeScript-based project.
-
-## GitHub Overview
+## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=peymannamvar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=peymannamvar&show_icons=true&theme=tokyonight&hide_border=true" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=peymannamvar&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -61,6 +66,6 @@ I'm a Web Developer passionate about building digital products and creating intu
 
 <div align="center">
 
-**Building with purpose. Creating with curiosity.**
+*Build. Create. Improve.*
 
 </div>
