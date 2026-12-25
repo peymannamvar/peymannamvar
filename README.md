@@ -1,43 +1,66 @@
-# Hey, I'm a Developer 👾
+ <div align="center">
 
-**Building for the web. Learning to engineer software.**
+# Peyman Namvar
 
-I'm a Web Developer and Software Engineering student passionate about technology, programming, and building digital products.
+### Frontend Developer | Web Developer
 
-Currently exploring front-end development while expanding my knowledge of software engineering and the fundamentals of building reliable software.
+I build modern web experiences with a focus on clean interfaces, thoughtful design, and practical solutions.
 
-### About Me
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peymannamvar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peyman-namvar/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/peyman.namvar/)
 
-- 💻 Focused on Web & Front-end Development
-- 🎨 Interested in UI/UX and clean user interfaces
-- 🛠️ Working with WordPress and Elementor
-- 🐍 Exploring Python and programming fundamentals
-- 📚 Learning Software Engineering, System Design & Architecture
-- 🚀 Working towards becoming a well-rounded Software Engineer
+</div>
 
-### Tech Stack & Tools
+---
+
+## About Me
+
+I'm a Web Developer passionate about building digital products and creating intuitive user experiences.
+
+- Focused on **Frontend & Web Development**
+- Interested in **UI/UX Design** and modern web interfaces
+- Experienced with **WordPress** and website development
+- Enjoy working with programming languages and exploring how software systems work
+- Interested in building useful products and turning ideas into reality
+
+## Tech Stack & Tools
 
 **Languages & Web Technologies**
 
-HTML · CSS · JavaScript · Python
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,tailwind" />
+</p>
 
 **Tools & Platforms**
 
-Git · GitHub · WordPress · Elementor
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,wordpress,figma,ps,vscode" />
+</p>
 
-**Interests**
+## Featured Projects
 
-Front-end Development · UI/UX · Software Engineering · Software Architecture
+- **[PHP Blog](https://github.com/peymannamvar/php_blog)** — A functional blog with a lightweight CMS built using PHP.
+- **[Todo List](https://github.com/peymannamvar/todolist)** — A task management application built with JavaScript and Tailwind CSS.
+- **[Portfolio](https://github.com/peymannamvar/portfolio)** — My personal portfolio website.
+- **[DrCopy](https://github.com/peymannamvar/drcopy)** — A TypeScript-based project.
 
-### Currently Exploring
+## GitHub Overview
 
-- Improving my JavaScript and front-end development skills
-- Building practical web applications
-- Strengthening problem-solving and programming fundamentals
-- Exploring back-end development and databases
+<div align="center">
 
-### Beyond Code
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=peymannamvar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-I'm a tech enthusiast who enjoys exploring how things work, experimenting with new technologies, and turning ideas into real projects.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=peymannamvar&layout=compact&theme=tokyonight&hide_border=true" />
 
-**Always curious. Always learning. Always building. 🚀**
+<img width="95%" src="https://streak-stats.demolab.com?user=peymannamvar&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Building with purpose. Creating with curiosity.**
+
+</div>
